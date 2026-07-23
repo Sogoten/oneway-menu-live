@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONE WAY — Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB%20Garamond:wght@400;600;700&display=swap">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 100%; }
+  body { background: #FDF6E3; font-family: 'EB Garamond', Georgia, serif; color: #2C2C2C; min-height: 100vh; }
+  .menu-header { text-align: center; padding: 2.5rem 1rem 1.5rem; }
+  .menu-name { font-family: 'EB Garamond', Georgia, serif; font-weight: 700; font-size: 2.8em; color: #c0392b; letter-spacing: 2px; }
+  .menu-tagline { font-size: 0.85em; color: #888; margin-top: 4px; letter-spacing: 2px; text-transform: uppercase; }
+  .nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; padding: 0.6rem 1rem; position: sticky; top: 0; z-index: 100; background: #FDF6E3; border-bottom: 1px solid rgba(0,0,0,0.08); }
+  .nav a { text-decoration: none; color: #888; font-size: 0.72em; letter-spacing: 1.2px; text-transform: uppercase; padding: 5px 10px; border-radius: 99px; border: 1px solid transparent; transition: all 0.2s; }
+  .nav a:hover, .nav a.active { color: #c0392b; border-color: #c0392b; background: rgba(0,0,0,0.03); }
+  .content { max-width: 700px; margin: 0 auto; padding: 0 1rem 4rem; }
+  .section { padding-top: 2rem; }
+  .section-title { font-family: 'EB Garamond', Georgia, serif; font-weight: 700; font-size: 1.7em; color: #c0392b; margin-bottom: 0.5rem; text-align: center; }
+  .section hr { border: none; border-top: 1px solid rgba(0,0,0,0.1); margin: 0.5rem 0 1rem; }
+  .sub-section { margin-bottom: 1.5rem; }
+  .sub-title { font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 1.25em; color: #c0392b; margin-bottom: 0.5rem; padding-left: 0.2rem; opacity: 0.85; }
+  .item { padding: 0.55rem 0; border-bottom: 1px dotted rgba(0,0,0,0.1); }
+  .item:last-child { border-bottom: none; }
+  .item-row-m { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .item-name { font-size: 0.95em; font-weight: 600; color: #3d2b1f; flex: 1; }
+  .item-price { font-size: 0.9em; font-weight: 600; color: #c0392b; white-space: nowrap; }
+  .item-desc { font-size: 0.78em; color: #777; margin-top: 3px; line-height: 1.5; white-space: pre-line; }
+  footer { text-align: center; padding: 2rem 1rem 3rem; font-size: 0.75em; color: #aaa; border-top: 1px solid rgba(0,0,0,0.08); margin-top: 2rem; }
+  @media (max-width: 480px) { .menu-name { font-size: 2.2em; } .content { padding: 0 0.8rem 3rem; } }
+</style>
+</head>
+<body>
+<header class="menu-header">
+  <div class="menu-name">ONE WAY</div>
+  <div class="menu-tagline">Burger • Gyros • Souvlaki</div>
+</header>
+<nav class="nav">
+  <a href="#burgers">Burgers</a>
+  <a href="#sandwich">Sandwich &amp; Σαλάτες</a>
+  <a href="#gyros">Γύρος - Σουβλάκι</a>
+  <a href="#drinks">Ποτά</a>
+</nav>
+<div class="content">
+  <section class="section" id="burgers"><h2 class="section-title">Burgers</h2><hr><div class="item"><div class="item-row-m"><span class="item-name">Burger</span><span class="item-price">5,50 €</span></div><div class="item-desc">Lettuce, tomato, cheese, bacon, mayo, mustard, φρέσκιες πατάτες</div></div><div class="item"><div class="item-row-m"><span class="item-name">Chicken Burger</span><span class="item-price">5,00 €</span></div></div><div class="item"><div class="item-row-m"><span class="item-name">Gyros Burger</span><span class="item-price">5,50 €</span></div></div><div class="item"><div class="item-row-m"><span class="item-name">Vegetable Burger</span><span class="item-price">5,00 €</span></div></div></section><section class="section" id="sandwich"><h2 class="section-title">Sandwich &amp; Σαλάτες</h2><hr><div class="item"><div class="item-row-m"><span class="item-name">Club Sandwich</span><span class="item-price">7,00 €</span></div></div><div class="item"><div class="item-row-m"><span class="item-name">Vegetarian Sandwich</span><span class="item-price">3,50 €</span></div></div><div class="item"><div class="item-row-m"><span class="item-name">Χωριάτικη / Greek Salad</span><span class="item-price">6,00 €</span></div></div><div class="item"><div class="item-row-m"><span class="item-name">Αγγουροντομάτα / Tomato Cucumber</span><span class="item-price">4,00 €</span></div></div><div class="item"><div class="item-row-m"><span class="item-name">Πατάτες Τηγανιτές / French Fries</span><span class="item-price">3,50 €</span></div></div></section><section class="section" id="gyros"><h2 class="section-title">Γύρος - Σουβλάκι</h2><hr><div class="item"><div class="item-row-m"><span class="item-name">Σκεπαστή με Γύρο / Double Pita Gyros</span><span class="item-price">8,50 €</span></div></div><div class="item"><div class="item-row-m"><span class="item-name">Γύρος Χοιρινός / Pork Gyros</span><span class="item-price">4,00 € / 10,00 €</span></div><div class="item-desc">Πίτα / Μερίδα</div></div><div class="item"><div class="item-row-m"><span class="item-name">Γύρος Κοτόπουλο / Chicken Gyros</span><span class="item-price">4,00 € / 10,00 €</span></div><div class="item-desc">Πίτα / Μερίδα</div></div><div class="item"><div class="item-row-m"><span class="item-name">Σουβλάκι Χοιρινό / Pork Souvlaki</span><span class="item-price">3,80 € / 10,00 €</span></div><div class="item-desc">Πίτα / Μερίδα</div></div><div class="item"><div class="item-row-m"><span class="item-name">Σουβλάκι Κοτόπουλο / Chicken Souvlaki</span><span class="item-price">4,00 € / 10,00 €</span></div><div class="item-desc">Πίτα / Μερίδα</div></div><div class="item"><div class="item-row-m"><span class="item-name">Μπιφτέκι</span><span class="item-price">3,80 € / 10,00 €</span></div><div class="item-desc">Πίτα / Μερίδα</div></div><div class="item"><div class="item-row-m"><span class="item-name">Κοτομπουκιές / Chicken Nuggets</span><span class="item-price">4,00 € / 10,00 €</span></div><div class="item-desc">Πίτα / Μερίδα</div></div><div class="item"><div class="item-row-m"><span class="item-name">Λουκάνικο / Sausage</span><span class="item-price">3,50 € / 9,00 €</span></div><div class="item-desc">Πίτα / Μερίδα</div></div></section><section class="section" id="drinks"><h2 class="section-title">Ποτά</h2><hr><div class="item"><div class="item-row-m"><span class="item-name">Αναψυκτικό / Soft Drinks</span><span class="item-price">1,50 € / 2,50 €</span></div></div><div class="item"><div class="item-row-m"><span class="item-name">Μπύρα / Beer</span><span class="item-price">2,00 € / 2,50 €</span></div></div><div class="item"><div class="item-row-m"><span class="item-name">Νερό / Water</span><span class="item-price">0,50 €</span></div></div></section>
+</div>
+<footer>Τρίτη–Σάββατο 12:00–22:00 · Κυριακή 12:00–18:00 · Δευτέρα κλειστά &nbsp;·&nbsp; 28ης Οκτωβρίου 3, Κεντρική πλατεία, Λιτόχωρο &nbsp;·&nbsp; 2352081222</footer>
+<script>
+  const navLinks=document.querySelectorAll('.nav a');
+  const sections=document.querySelectorAll('.section');
+  const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.classList.remove('active'));const a=document.querySelector('.nav a[href="#'+e.target.id+'"]');if(a){a.classList.add('active');a.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'})}}})} ,{threshold:0.3});
+  sections.forEach(s=>obs.observe(s));
+</script>
+</body>
+</html>
